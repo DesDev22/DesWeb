@@ -1,0 +1,300 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    background: #1a3129;
+}
+
+.cont{
+    padding: 10px 100px;
+}
+
+.cont-p{
+    color: white
+}
+
+.conts{
+    background: #37705664;
+    padding: 0px 4px;
+    display: block;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-around ;
+    align-items: center;
+}
+
+.nav{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.stom{
+    margin-bottom: 10px;
+    margin-right: 420px;
+    margin-left: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.me{
+    margin-left: 50px;
+}
+
+.logo{
+    color: white;
+    font-family: sans-serif;
+    font-size: 20px;
+    margin-left: 4px;
+}
+
+ul li{
+    display: inline;
+    margin: 10px;
+    padding-left: 10px;
+}
+
+li a{
+    text-decoration: none;
+    color: white;
+    transition: all;
+    transition-duration: 1s;
+    transition-timing-function: ease-in-out;
+}
+
+.me a:hover{
+    color: black;
+    cursor: pointer;
+}
+
+.need{
+    background: #bbea7b;
+    padding: 4px 6px;
+    width: 60px;
+    height: 100px;
+    color: rgb(30, 28, 28);
+}
+
+.main{
+    width: 1325px;
+    height: 210px;
+    background: #F6FBE9;
+    margin-top: 40px;
+    margin-left: 100px;
+}
+
+.m-img{
+    margin-top: 20px;
+    margin-left: 650px;
+}
+
+.look{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-family: sans-serif;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.parag{
+    max-width: 1200px;
+    margin-left: 50px;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head-two{
+    margin-top: 40px;
+}
+
+.how{
+    margin-bottom: 10px;
+    font-size: 25px;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.prime{
+    max-width: 1200px;
+    margin-left: 200px;
+}
+
+q{
+    margin-left: 400px;
+}
+
+.hot{
+    margin-top: 70px;
+    margin-right: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.water{
+    display: grid;
+    grid-template-columns: repeat(2, 680px);
+    grid-template-rows: repeat(5, 250px);
+    margin-left: 130px;
+}
+
+.go{
+    margin-top: 20px;
+    /* margin-bottom: 10px; */
+    margin-right: 380px;
+    margin-left: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.one{
+    z-index: -1;
+    font-size: 60px;
+    color: #1a3129;
+    margin-bottom: -30px;
+}
+
+.when{
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.outin{
+    margin-left: 20px;
+    max-width: 600px;
+    margin-top: 10px;
+}
+
+.love{
+    z-index: 1;
+  padding: 10px 10px;
+  background: #37705664;
+  width: 650px;
+  height: 150px;
+}
+
+.ghost{
+    margin-top: 30px;
+    margin-left: 90px;
+    background: #dbee91;
+    width: 1330px;
+    height: 180px;
+}
+
+.mrs{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.mrs-head{
+    margin-bottom: 10px;
+    margin-right: 180px;
+    font-family: sans-serif;
+}
+
+.mr-imgs{
+    margin-left: 1210px;
+    margin-top: -26px;
+}
+
+.mr-p{
+    margin-left: 85px;
+}
+
+.mrs-btn{
+    border: none;
+    margin-left: 120px;
+    width: 100px;
+    height: 30px;
+    background: #8eb557;
+}
+
+.foot{
+    margin-top: 50px;
+    background: #1a3129;
+    height: 170px;
+}
+
+.feet{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.log{
+    margin-top: 20px;
+    color: white;
+    margin-right: 1400px;
+
+}
+
+.img-feet{
+    margin-top: 20px;
+    border-radius: 100%;
+    margin-left: 80px;
+    margin-right: 10px;
+}
+
+.baby{
+    margin-left: 700px;
+    margin-top: -70px;
+}
+
+.true{
+    margin-left: 10px;
+    border-radius: 80%;
+    padding-top: 35px;
+}
+
+.fan{
+    margin-left: 50px;
+}
+
+.last{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 40px;
+    margin-left: 85px;
+    padding: 0px 10px;
+    background: #37705664;
+    width: 1330px;
+    height: 50px;
+}
+
+.first{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.laloli{
+    color: white;
+    margin-right: 30px;
+}
+
+.ball{
+    border-radius: 100%;
+    margin-right: 10px;
+}
+
+.sweet{
+    color: white;
+    margin-left: 500px;
+}
